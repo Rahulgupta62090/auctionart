@@ -1,1 +1,1 @@
-- [x] 1. Install GitHub CLI (winget)
+- [x] 4. git commit -m "Initial commit: AuctionArt MERN auction platform"
